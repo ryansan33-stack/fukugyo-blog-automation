@@ -1,0 +1,6 @@
+.env
+site/public/
+site/resources/
+.hugo_build.lock
+__pycache__/
+*.pyc
