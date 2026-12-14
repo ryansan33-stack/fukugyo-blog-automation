@@ -15,7 +15,7 @@ scripts/   記事ドラフト自動生成スクリプト（Claude API使用）
 
 ```bash
 pip install -r scripts/requirements.txt
-export ANTHROPIC_API_KEY=sk-ant-...
+export BLOG_ANTHROPIC_API_KEY=sk-ant-...
 ```
 
 ## 記事を書く

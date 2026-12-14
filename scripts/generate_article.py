@@ -34,7 +34,7 @@ def slugify(keyword: str) -> str:
 
 
 def generate(keyword: str) -> str:
-    client = Anthropic()
+    client = Anthropic(api_key=os.environ["BLOG_ANTHROPIC_API_KEY"])
     message = client.messages.create(
         model=MODEL,
         max_tokens=4000,
@@ -71,8 +71,8 @@ def main() -> None:
         print("使い方: python scripts/generate_article.py \"キーワード\"", file=sys.stderr)
         sys.exit(1)
 
-    if not os.environ.get("ANTHROPIC_API_KEY"):
-        print("環境変数 ANTHROPIC_API_KEY が設定されていません。", file=sys.stderr)
+    if not os.environ.get("BLOG_ANTHROPIC_API_KEY"):
+        print("環境変数 BLOG_ANTHROPIC_API_KEY が設定されていません。", file=sys.stderr)
         sys.exit(1)
 
     keyword = sys.argv[1]
