@@ -1,7 +1,7 @@
 baseURL: "https://ryansan33-stack.github.io/fukugyo-blog-automation/"
 languageCode: ja-jp
 defaultContentLanguage: ja
-title: "ひとり暮らしコスパ研究所"
+title: "かたづけコンパス"
 theme: PaperMod
 
 pagination:
@@ -40,9 +40,10 @@ params:
   tocopen: false
 
   homeInfoParams:
-    Title: "ひとり暮らしコスパ研究所"
+    Title: "かたづけコンパス"
     Content: >
-      一人暮らしの家電・サブスクリプションサービスをコスパ重視で比較・レビューするブログです。
+      トランクルーム・収納サービスの比較や、遺品整理・ゴミ屋敷清掃など
+      「家の片付け」にまつわる悩みを、料金・条件を比較しながら解説するブログです。
 
   socialIcons:
     - name: rss
