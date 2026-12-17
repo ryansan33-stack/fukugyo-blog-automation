@@ -44,7 +44,7 @@ def generate(keyword: str) -> str:
     client = Anthropic(api_key=os.environ["BLOG_ANTHROPIC_API_KEY"])
     message = client.messages.create(
         model=MODEL,
-        max_tokens=4000,
+        max_tokens=8000,
         system=SYSTEM_PROMPT,
         messages=[
             {
