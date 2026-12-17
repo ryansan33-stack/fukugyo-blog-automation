@@ -1,7 +1,11 @@
-# fukugyo-blog-automation
+# katazuke-compass
 
-「ひとり暮らしコスパ研究所」— 一人暮らし向け家電・サブスクのコスパ比較ブログ。
-副業として月10万円の収益を目指すプロジェクト。詳しいプランは [PLAN.md](./PLAN.md) を参照。
+「かたづけコンパス」— トランクルーム・収納、遺品整理、ゴミ屋敷清掃など
+「家の片付け」にまつわる悩みを比較・解説するブログ。
+副業として月10万円の収益を目指すプロジェクト。詳しいプランは [PLAN.md](./PLAN.md)、
+ジャンル選定の経緯は [NICHE_RESEARCH.md](./NICHE_RESEARCH.md) を参照。
+
+現在はフェーズ1として、トランクルーム特化で記事を投入中（詳細は PLAN.md 参照）。
 
 ## 構成
 
@@ -21,7 +25,7 @@ export BLOG_ANTHROPIC_API_KEY=sk-ant-...
 ## 記事を書く
 
 ```bash
-python scripts/generate_article.py "一人暮らし 冷蔵庫 選び方"
+python scripts/generate_article.py "トランクルーム 比較 おすすめ"
 ```
 
 `site/content/posts/` にドラフト（`draft: true`）が生成されます。
