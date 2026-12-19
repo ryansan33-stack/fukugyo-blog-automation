@@ -1,4 +1,5 @@
 baseURL: "https://ryansan33-stack.github.io/katazuke-compass/"
+canonifyURLs: true
 theme: congo
 defaultContentLanguage: ja
 disableLanguages: ["en"]
