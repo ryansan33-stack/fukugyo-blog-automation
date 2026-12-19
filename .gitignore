@@ -4,3 +4,5 @@ site/resources/
 .hugo_build.lock
 __pycache__/
 *.pyc
+site/themes/congo/node_modules/
+site/themes/congo/assets/css/compiled/

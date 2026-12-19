@@ -31,6 +31,19 @@ jobs:
           hugo-version: "0.160.0"
           extended: true
 
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+          cache-dependency-path: ./site/themes/congo/package-lock.json
+
+      - name: Build theme CSS
+        working-directory: ./site/themes/congo
+        run: |
+          npm ci
+          npm run build
+
       - name: Build
         working-directory: ./site
         run: hugo --minify

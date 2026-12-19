@@ -3,6 +3,9 @@ title: "このブログについて"
 layout: "single"
 url: "/about/"
 summary: "about"
+showDate: false
+showReadingTime: false
+showBreadcrumbs: false
 ---
 
 「かたづけコンパス」は、トランクルーム・レンタル収納の比較、遺品整理、

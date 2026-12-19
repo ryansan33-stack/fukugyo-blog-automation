@@ -10,7 +10,7 @@
 ## 構成
 
 ```
-site/      Hugoサイト本体（PaperModテーマ使用）
+site/      Hugoサイト本体（Congoテーマ使用、Tailwind CSS）
 scripts/   記事ドラフト自動生成スクリプト（Claude API使用）
 .github/   GitHub Pages自動デプロイ用ワークフロー
 ```
@@ -34,8 +34,15 @@ GitHub Actions経由でGitHub Pagesに公開されます。
 
 ## ローカルでサイトを確認する
 
+テーマ（Congo）がTailwind CSSを使っているため、初回・テーマ更新後は
+CSSのビルドが必要です。
+
 ```bash
-cd site
+cd site/themes/congo
+npm install
+npm run build
+
+cd ../..
 hugo server
 ```
 
